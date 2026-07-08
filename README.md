@@ -1,3 +1,11 @@
-# Syntecxhub_Project_Design
-# Syntecxhub Project
-Figma Design Link: [https://www.figma.com/make/w6MLKJsxTeFxChKtvgejDl/Design-Landing-Page?t=t3YSIXoscvWq1OYO-1]
+
+  # Design Landing Page
+
+  This is a code bundle for Design Landing Page. The original project is available at https://www.figma.com/design/w6MLKJsxTeFxChKtvgejDl/Design-Landing-Page.
+
+  ## Running the code
+
+  Run `npm i` to install the dependencies.
+
+  Run `npm run dev` to start the development server.
+  
